@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 260" width="100%" height="100%">
+  <defs>
+    <radialGradient id="petalGrad1" cx="40%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#FF758F"/>
+      <stop offset="60%" stop-color="#FF4D6D"/>
+      <stop offset="100%" stop-color="#C9184A"/>
+    </radialGradient>
+    <linearGradient id="stemGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#52B788"/>
+      <stop offset="100%" stop-color="#2D6A4F"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Stem -->
+  <path d="M100 120 C98 160 108 200 102 250" stroke="url(#stemGrad)" stroke-width="6" stroke-linecap="round" fill="none"/>
+
+  <!-- Left Leaf -->
+  <path d="M99 170 C70 160 55 180 60 195 C75 195 95 185 99 174 Z" fill="#52B788"/>
+  <path d="M99 170 C80 178 70 188 60 195" stroke="#2D6A4F" stroke-width="1.5" fill="none"/>
+
+  <!-- Right Leaf -->
+  <path d="M101 200 C130 190 145 208 140 222 C125 222 105 212 101 204 Z" fill="#52B788"/>
+  <path d="M101 200 C120 208 130 216 140 222" stroke="#2D6A4F" stroke-width="1.5" fill="none"/>
+
+  <!-- Rose Blossom -->
+  <g transform="translate(100, 75)">
+    <!-- Outer Petals -->
+    <path d="M-45 0 C-45 -35 -15 -50 0 -45 C15 -50 45 -35 45 0 C45 35 15 50 0 45 C-15 50 -45 35 -45 0 Z" fill="url(#petalGrad1)" opacity="0.9"/>
+    
+    <!-- Mid Petals -->
+    <path d="M-35 -10 C-35 -40 0 -45 15 -35 C35 -20 38 10 25 30 C10 42 -25 35 -35 -10 Z" fill="#FF4D6D"/>
+    <path d="M35 -10 C35 -40 0 -45 -15 -35 C-35 -20 -38 10 -25 30 C-10 42 25 35 35 -10 Z" fill="#FF758F"/>
+    
+    <!-- Heart Petals Core -->
+    <path d="M0 -25 C-15 -35 -25 -15 -12 5 C-2 15 0 20 0 20 C0 20 2 15 12 5 C25 -15 15 -35 0 -25 Z" fill="#C9184A"/>
+    <path d="M-10 -15 C-20 -5 -10 10 0 16 C10 10 20 -5 10 -15 C5 -22 -5 -22 -10 -15 Z" fill="#A4133C"/>
+    
+    <!-- Dew drops -->
+    <circle cx="15" cy="-8" r="2.5" fill="#FFF" opacity="0.7"/>
+    <circle cx="-18" cy="12" r="2" fill="#FFF" opacity="0.7"/>
+  </g>
+  <!-- Sparkles -->
+  <circle cx="45" cy="45" r="3" fill="#FFB3C6"/>
+  <circle cx="155" cy="65" r="2" fill="#FFB3C6"/>
+  <circle cx="140" cy="35" r="4" fill="#FFB3C6"/>
+</svg>

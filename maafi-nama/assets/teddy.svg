@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 320" width="100%" height="100%">
+  <defs>
+    <radialGradient id="teddyGrad" cx="40%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#F7D6B5"/>
+      <stop offset="70%" stop-color="#E2B488"/>
+      <stop offset="100%" stop-color="#C69363"/>
+    </radialGradient>
+    <radialGradient id="earInner" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFD6E0"/>
+      <stop offset="100%" stop-color="#FFA8BA"/>
+    </radialGradient>
+    <filter id="softShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#804a26" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+
+  <!-- Shadow below -->
+  <ellipse cx="150" cy="305" rx="90" ry="12" fill="#000" opacity="0.08"/>
+
+  <!-- Left Ear -->
+  <circle cx="95" cy="85" r="32" fill="url(#teddyGrad)"/>
+  <circle cx="95" cy="85" r="18" fill="url(#earInner)"/>
+
+  <!-- Right Ear -->
+  <circle cx="205" cy="85" r="32" fill="url(#teddyGrad)"/>
+  <circle cx="205" cy="85" r="18" fill="url(#earInner)"/>
+
+  <!-- Body -->
+  <ellipse cx="150" cy="225" rx="72" ry="76" fill="url(#teddyGrad)" filter="url(#softShadow)"/>
+  <!-- Belly -->
+  <ellipse cx="150" cy="235" rx="46" ry="50" fill="#FFF2DE"/>
+
+  <!-- Left Foot -->
+  <ellipse cx="90" cy="280" rx="30" ry="22" fill="url(#teddyGrad)" transform="rotate(-15 90 280)"/>
+  <ellipse cx="90" cy="280" rx="18" ry="13" fill="#FFA8BA" transform="rotate(-15 90 280)"/>
+
+  <!-- Right Foot -->
+  <ellipse cx="210" cy="280" rx="30" ry="22" fill="url(#teddyGrad)" transform="rotate(15 210 280)"/>
+  <ellipse cx="210" cy="280" rx="18" ry="13" fill="#FFA8BA" transform="rotate(15 210 280)"/>
+
+  <!-- Head -->
+  <ellipse cx="150" cy="140" rx="78" ry="68" fill="url(#teddyGrad)" filter="url(#softShadow)"/>
+
+  <!-- Snout / Muzzle -->
+  <ellipse cx="150" cy="158" rx="30" ry="22" fill="#FFF2DE"/>
+  
+  <!-- Nose -->
+  <path d="M140 148 C145 142 155 142 160 148 C162 153 150 160 150 160 C150 160 138 153 140 148 Z" fill="#5A3825"/>
+  <ellipse cx="147" cy="147" rx="3" ry="1.5" fill="#FFF" opacity="0.6"/>
+
+  <!-- Mouth -->
+  <path d="M150 160 L150 166 M144 166 Q150 172 150 166 Q150 172 156 166" stroke="#5A3825" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+
+  <!-- Cute Eyes (Sad / Pleading 🥺) -->
+  <ellipse cx="120" cy="132" rx="9" ry="11" fill="#3D2314"/>
+  <circle cx="117" cy="128" r="4.5" fill="#FFF"/>
+  <circle cx="123" cy="136" r="2.5" fill="#FFF"/>
+
+  <ellipse cx="180" cy="132" rx="9" ry="11" fill="#3D2314"/>
+  <circle cx="177" cy="128" r="4.5" fill="#FFF"/>
+  <circle cx="183" cy="136" r="2.5" fill="#FFF"/>
+
+  <!-- Sad Eyebrows -->
+  <path d="M112 118 Q120 123 128 119" stroke="#5A3825" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+  <path d="M188 118 Q180 123 172 119" stroke="#5A3825" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+
+  <!-- Rosy Blushing Cheeks -->
+  <ellipse cx="106" cy="154" rx="14" ry="9" fill="#FF85A1" opacity="0.6"/>
+  <ellipse cx="194" cy="154" rx="14" ry="9" fill="#FF85A1" opacity="0.6"/>
+  <!-- Cute tear shimmer -->
+  <circle cx="126" cy="142" r="3" fill="#64B5F6" opacity="0.8"/>
+  <circle cx="174" cy="142" r="3" fill="#64B5F6" opacity="0.8"/>
+
+  <!-- Arms holding the SORRY sign -->
+  <!-- The Sign Board -->
+  <g transform="translate(65, 195)">
+    <!-- String or tape -->
+    <rect x="0" y="0" width="170" height="70" rx="14" fill="#FFF9F0" stroke="#FF85A1" stroke-width="3" filter="url(#softShadow)"/>
+    <rect x="5" y="5" width="160" height="60" rx="10" fill="none" stroke="#FFD6E0" stroke-width="2" stroke-dasharray="4,4"/>
+    <text x="85" y="32" font-family="'Caveat', 'Comic Sans MS', cursive, sans-serif" font-size="24" font-weight="bold" fill="#FF4D6D" text-anchor="middle">SORRY</text>
+    <text x="85" y="54" font-family="'Caveat', 'Comic Sans MS', cursive, sans-serif" font-size="16" fill="#804A26" text-anchor="middle">Maaf Kar Do Na? 🥺❤️</text>
+    <!-- Little hearts on sign -->
+    <path d="M22 18 Q26 12 30 18 Q34 12 38 18 Q38 24 30 30 Q22 24 22 18 Z" fill="#FF85A1" transform="scale(0.5) translate(15, 10)"/>
+    <path d="M22 18 Q26 12 30 18 Q34 12 38 18 Q38 24 30 30 Q22 24 22 18 Z" fill="#FF85A1" transform="scale(0.5) translate(280, 10)"/>
+  </g>
+
+  <!-- Paws holding sign -->
+  <ellipse cx="78" cy="210" rx="16" ry="13" fill="url(#teddyGrad)" transform="rotate(20 78 210)"/>
+  <ellipse cx="222" cy="210" rx="16" ry="13" fill="url(#teddyGrad)" transform="rotate(-20 222 210)"/>
+</svg>

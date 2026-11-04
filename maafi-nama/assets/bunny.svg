@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 220" width="100%" height="100%">
+  <!-- Left Ear -->
+  <ellipse cx="75" cy="55" rx="14" ry="45" fill="#FFFFFF" stroke="#FFD6E0" stroke-width="3" transform="rotate(-10 75 55)"/>
+  <ellipse cx="75" cy="58" rx="8" ry="32" fill="#FFA8BA" transform="rotate(-10 75 58)"/>
+
+  <!-- Right Ear -->
+  <ellipse cx="125" cy="55" rx="14" ry="45" fill="#FFFFFF" stroke="#FFD6E0" stroke-width="3" transform="rotate(10 125 55)"/>
+  <ellipse cx="125" cy="58" rx="8" ry="32" fill="#FFA8BA" transform="rotate(10 125 58)"/>
+
+  <!-- Body -->
+  <ellipse cx="100" cy="165" rx="52" ry="45" fill="#FFFFFF" stroke="#FFD6E0" stroke-width="2"/>
+
+  <!-- Head -->
+  <ellipse cx="100" cy="115" rx="56" ry="48" fill="#FFFFFF" stroke="#FFD6E0" stroke-width="2"/>
+
+  <!-- Cute Eyes -->
+  <circle cx="80" cy="112" r="6" fill="#3D2314"/>
+  <circle cx="78" cy="110" r="2.5" fill="#FFFFFF"/>
+  <circle cx="120" cy="112" r="6" fill="#3D2314"/>
+  <circle cx="118" cy="110" r="2.5" fill="#FFFFFF"/>
+
+  <!-- Blushing Cheeks -->
+  <ellipse cx="68" cy="125" rx="12" ry="7" fill="#FF85A1" opacity="0.65"/>
+  <ellipse cx="132" cy="125" rx="12" ry="7" fill="#FF85A1" opacity="0.65"/>
+
+  <!-- Nose & Mouth -->
+  <polygon points="97,120 103,120 100,124" fill="#FF85A1"/>
+  <path d="M96 125 Q100 128 100 125 Q100 128 104 125" stroke="#3D2314" stroke-width="2" stroke-linecap="round" fill="none"/>
+
+  <!-- Little Paws holding a heart -->
+  <ellipse cx="75" cy="162" rx="12" ry="9" fill="#FFFFFF" stroke="#FFD6E0" stroke-width="2"/>
+  <ellipse cx="125" cy="162" rx="12" ry="9" fill="#FFFFFF" stroke="#FFD6E0" stroke-width="2"/>
+
+  <!-- Little Heart in hands -->
+  <path d="M100 152 C95 142 80 148 85 160 C90 170 100 176 100 176 C100 176 110 170 115 160 C120 148 105 142 100 152 Z" fill="#FF4D6D"/>
+</svg>

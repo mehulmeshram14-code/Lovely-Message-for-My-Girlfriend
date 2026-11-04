@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 260" width="100%" height="100%">
+  <defs>
+    <radialGradient id="bearBoy" cx="40%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#F5D0A9"/>
+      <stop offset="80%" stop-color="#DFAC78"/>
+      <stop offset="100%" stop-color="#C28B52"/>
+    </radialGradient>
+    <radialGradient id="bearGirl" cx="40%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#FFF0F5"/>
+      <stop offset="70%" stop-color="#FFD6E0"/>
+      <stop offset="100%" stop-color="#FFA8BA"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Ground shadow -->
+  <ellipse cx="160" cy="245" rx="110" ry="12" fill="#000" opacity="0.08"/>
+
+  <!-- Boy Bear (Left) Ears -->
+  <circle cx="85" cy="70" r="22" fill="url(#bearBoy)"/>
+  <circle cx="85" cy="70" r="12" fill="#FFD6E0"/>
+  <circle cx="135" cy="65" r="18" fill="url(#bearBoy)"/>
+
+  <!-- Girl Bear (Right) Ears -->
+  <circle cx="185" cy="65" r="18" fill="url(#bearGirl)"/>
+  <circle cx="235" cy="70" r="22" fill="url(#bearGirl)"/>
+  <circle cx="235" cy="70" r="12" fill="#FF85A1"/>
+
+  <!-- Girl Bear Bow -->
+  <path d="M210 50 Q220 58 230 50 Q220 66 210 50 Z" fill="#FF4D6D"/>
+  <path d="M230 50 Q240 58 250 50 Q240 66 230 50 Z" fill="#FF4D6D"/>
+  <circle cx="230" cy="54" r="5" fill="#FFF"/>
+
+  <!-- Boy Body -->
+  <ellipse cx="120" cy="180" rx="55" ry="58" fill="url(#bearBoy)"/>
+  <!-- Girl Body -->
+  <ellipse cx="200" cy="180" rx="55" ry="58" fill="url(#bearGirl)"/>
+
+  <!-- Boy Head -->
+  <ellipse cx="115" cy="115" rx="52" ry="46" fill="url(#bearBoy)"/>
+  <!-- Girl Head -->
+  <ellipse cx="205" cy="115" rx="52" ry="46" fill="url(#bearGirl)"/>
+
+  <!-- Boy Snout & Face -->
+  <ellipse cx="125" cy="125" rx="20" ry="15" fill="#FFF2DE"/>
+  <path d="M120 120 C123 117 127 117 130 120 C130 123 125 126 125 126 Z" fill="#5A3825"/>
+  <path d="M125 126 L125 130 M122 130 Q125 133 128 130" stroke="#5A3825" stroke-width="1.8" fill="none"/>
+  <!-- Happy closed eyes (^_^) -->
+  <path d="M98 108 Q108 100 115 109" stroke="#5A3825" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+  <ellipse cx="98" cy="120" rx="8" ry="5" fill="#FF85A1" opacity="0.6"/>
+
+  <!-- Girl Snout & Face -->
+  <ellipse cx="195" cy="125" rx="20" ry="15" fill="#FFF9F0"/>
+  <path d="M190 120 C193 117 197 117 200 120 C200 123 195 126 195 126 Z" fill="#5A3825"/>
+  <path d="M195 126 L195 130 M192 130 Q195 133 198 130" stroke="#5A3825" stroke-width="1.8" fill="none"/>
+  <!-- Happy closed eyes -->
+  <path d="M205 109 Q212 100 222 108" stroke="#5A3825" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+  <!-- Long cute eyelashes -->
+  <line x1="222" y1="106" x2="226" y2="103" stroke="#5A3825" stroke-width="2" stroke-linecap="round"/>
+  <ellipse cx="222" cy="120" rx="8" ry="5" fill="#FF85A1" opacity="0.6"/>
+
+  <!-- Embracing Arms Hugging -->
+  <path d="M85 160 C110 160 170 170 190 155 C195 152 195 168 185 174 C160 185 105 180 85 175 Z" fill="url(#bearBoy)"/>
+  <path d="M235 160 C210 160 150 170 130 155 C125 152 125 168 135 174 C160 185 215 180 235 175 Z" fill="url(#bearGirl)"/>
+
+  <!-- Big Red/Pink Heart between them -->
+  <g transform="translate(160, 95) scale(0.9)">
+    <path d="M0 -15 C-12 -35 -35 -20 -35 0 C-35 20 0 35 0 45 C0 35 35 20 35 0 C35 -20 12 -35 0 -15 Z" fill="#FF4D6D">
+      <animate attributeName="transform" type="scale" values="0.9; 1.08; 0.9" dur="1.5s" repeatCount="indefinite" additive="sum"/>
+    </path>
+    <circle cx="-10" cy="-5" r="4" fill="#FFF" opacity="0.6"/>
+  </g>
+
+  <!-- Floating little hearts -->
+  <path d="M120 40 Q124 33 130 38 Q136 33 140 38 Q140 46 130 52 Q120 46 120 40 Z" fill="#FF85A1" transform="scale(0.7)"/>
+  <path d="M240 30 Q244 23 250 28 Q256 23 260 28 Q260 36 250 42 Q240 36 240 30 Z" fill="#FF85A1" transform="scale(0.6) translate(60, 10)"/>
+</svg>

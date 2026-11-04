@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>A Special Maafi Nama For My Jaan ❤️ | Forever Yours</title>
+  <meta name="description" content="A cute, romantic, and heartfelt digital apology for my girlfriend. Made with all my love.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🧸</text></svg>">
+  
+  <!-- Romantic Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Nunito:ital,wght@0,400;0,600;0,700;0,800;1,400&family=Playfair+Display:ital,wght@0,600;1,600&family=Quicksand:wght@400;500;600;700&family=Sacramento&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Scroll Progress Indicator -->
+  <div class="scroll-progress-container" id="scrollProgressContainer">
+    <div class="scroll-progress-bar" id="progressBar"></div>
+    <div class="scroll-progress-heart" id="progressHeart">💖</div>
+  </div>
+
+  <!-- Ambient Floating Background Canvas / Elements -->
+  <div class="ambient-background" id="ambientBg" aria-hidden="true"></div>
+
+  <!-- Music Player Toggle (Off by default) -->
+  <div class="music-toggle-container">
+    <button class="music-toggle-btn" id="musicToggleBtn" aria-label="Toggle romantic background music" title="Play romantic background music 🎶">
+      <span class="music-icon" id="musicIcon">🔇</span>
+      <span class="music-waves" id="musicWaves">
+        <span></span><span></span><span></span>
+      </span>
+      <span class="music-label" id="musicLabel">Play Music 🎶</span>
+    </button>
+    <audio id="bgMusic" loop preload="auto">
+      <source src="assets/love-bg.mp3" type="audio/mpeg">
+    </audio>
+  </div>
+
+  <!-- Cute Floating Quick-Love Button (Bottom Left) -->
+  <button class="floating-pookie-btn" id="floatingPookieBtn" title="Click for a quick hug!">
+    <span class="btn-emoji">💌</span>
+    <span class="btn-text">Pookie's Note</span>
+  </button>
+
+  <!-- Loading Screen Animation -->
+  <div class="loader-overlay" id="loaderOverlay">
+    <div class="loader-content">
+      <div class="loader-teddy">
+        <img src="assets/teddy.svg" alt="Cute Teddy Bear" onerror="this.onerror=null; this.src='assets/teddy.png';">
+      </div>
+      <p class="loader-text">Loading my heart for you... 🥺❤️</p>
+      <div class="loader-hearts">
+        <span>💖</span><span>🌸</span><span>✨</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==============================================
+       SECTION 1: INTRO SCREEN
+       ============================================== -->
+  <section class="section intro-section" id="introSection">
+    <div class="cloud-decor cloud-1"></div>
+    <div class="cloud-decor cloud-2"></div>
+    <div class="star-sparkle star-1">✨</div>
+    <div class="star-sparkle star-2">⭐</div>
+    <div class="star-sparkle star-3">✨</div>
+    <div class="star-sparkle star-4">💫</div>
+
+    <div class="container intro-container">
+      <div class="intro-badge">
+        <span class="badge-dot"></span>
+        <span>A message straight from the heart</span>
+        <span class="badge-dot"></span>
+      </div>
+
+      <!-- Cute Teddy Holding Sorry Sign -->
+      <div class="intro-visual-wrapper">
+        <div class="intro-teddy-card floating-anim">
+          <img src="assets/teddy.svg" alt="Cute Teddy Bear holding SORRY sign" class="intro-teddy-img" onerror="this.onerror=null; this.src='assets/teddy.png';">
+          <div class="intro-floating-heart h1">💖</div>
+          <div class="intro-floating-heart h2">🌸</div>
+          <div class="intro-floating-heart h3">🥺</div>
+        </div>
+      </div>
+
+      <div class="intro-text-content">
+        <h1 class="intro-heading">Heyyy, My Favourite Human 🥺❤️</h1>
+        <p class="intro-subtitle">
+          I know you’re a little upset with me… but your silly boy has something to say.
+        </p>
+
+        <button class="btn btn-primary btn-bounce" id="openMaafiBtn">
+          <span class="btn-inner">
+            <span class="btn-sparkle">✨</span>
+            <span class="btn-text">Open My Maafi Nama 💌</span>
+            <span class="btn-heart">❤️</span>
+          </span>
+        </button>
+      </div>
+
+      <div class="scroll-hint">
+        <span>Scroll down or tap button</span>
+        <div class="scroll-arrow">↓</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==============================================
+       SECTION 2: INTERACTIVE APOLOGY LETTER
+       ============================================== -->
+  <section class="section letter-section" id="letterSection">
+    <div class="container letter-container">
+      <div class="section-header">
+        <span class="section-tag">FOR MY POOKIE 🧸</span>
+        <h2 class="section-title">एक छोटासा माफ़ीनामा, मेरी जान ❤️</h2>
+        <p class="section-subtitle">Click the little wax seal below to unfold my letter...</p>
+      </div>
+
+      <!-- Envelope Component -->
+      <div class="envelope-wrapper" id="envelopeWrapper">
+        <div class="envelope" id="envelope">
+          <!-- Envelope Flap (3D folding top) -->
+          <div class="envelope-flap" id="envelopeFlap">
+            <div class="wax-seal" id="waxSeal" title="Click to open letter!">
+              <span class="seal-icon">❤️</span>
+              <span class="seal-ring"></span>
+            </div>
+          </div>
+          <!-- Envelope Pocket -->
+          <div class="envelope-pocket"></div>
+
+          <!-- Apology Letter Card (Slides out smoothly) -->
+          <article class="letter-paper" id="letterPaper">
+            <div class="letter-washi-tape"></div>
+            <div class="letter-stamp">
+              <span class="stamp-icon">🧸</span>
+              <span class="stamp-text">AIR MAIL<br>TO MY JAAN</span>
+            </div>
+
+            <div class="letter-header">
+              <h3 class="letter-title">Dear Meri Jaan,</h3>
+              <span class="letter-date">Written with all my heart ✨</span>
+            </div>
+
+            <div class="letter-body">
+              <p class="letter-salutation">Hey meri jaan,</p>
+              
+              <p>I know I messed up, and I am genuinely sorry for hurting you.</p>
+              
+              <p>Sometimes I fail to express myself the way I should, and sometimes my actions may make you feel things that you never deserved to feel.</p>
+              
+              <p class="highlight-quote">
+                “But one thing I want you to know is that you are incredibly special to me.”
+              </p>
+              
+              <p>I never want my ego, my mistakes, or my silly behaviour to become bigger than the love and respect I have for you.</p>
+              
+              <p>I know saying sorry is easy, but making things right takes effort.</p>
+              
+              <p class="letter-strong">And I want to put in that effort.</p>
+              
+              <p>You deserve to be understood, appreciated, respected, and loved in the most beautiful way possible.</p>
+              
+              <p>I’m not asking you to forget everything instantly.<br>
+              I’m just asking you to let me show you that I can do better.</p>
+              
+              <p class="letter-plea">I’m sorry, meri pyaari si jaan. 🥺</p>
+              
+              <p>Your silly boy loves you more than these little words can explain. ❤️</p>
+              
+              <div class="letter-signature">
+                <span class="sign-text">— Yours, Always 🧸</span>
+                <span class="sign-doodle">💖 ∞</span>
+              </div>
+            </div>
+
+            <div class="letter-actions">
+              <button class="btn btn-secondary btn-sm" id="closeLetterBtn">
+                Fold Letter Back ✉️
+              </button>
+            </div>
+          </article>
+        </div>
+
+        <p class="envelope-hint" id="envelopeHint">
+          👉 <span>Click the heart seal to open your letter!</span> 👈
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==============================================
+       SECTION 3: CUTE DOODLE ANIMATIONS & COMPANIONS
+       ============================================== -->
+  <section class="section doodles-section" id="doodlesSection">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">A LITTLE SMILE FOR YOU 🌸</span>
+        <h2 class="section-title">Little Friends Cheering For You! 🥺</h2>
+        <p class="section-subtitle">Touch them to see what they have to say to my princess...</p>
+      </div>
+
+      <div class="doodles-grid">
+        <!-- Doodle 1: Bouncing Teddy -->
+        <div class="doodle-card bounce-card" id="doodleTeddy">
+          <div class="doodle-graphic">
+            <img src="assets/teddy.svg" alt="Bouncing Teddy" class="doodle-img gentle-bounce" onerror="this.onerror=null; this.src='assets/teddy.png';">
+          </div>
+          <h4 class="doodle-name">Mister Teddy 🧸</h4>
+          <p class="doodle-desc">“He really is sorry... please give him a smile!”</p>
+          <button class="doodle-interact-btn" data-msg="Teddy says: *Pouts and offers you his softest cuddle!* 🧸🫂">Poke Teddy 👉</button>
+        </div>
+
+        <!-- Doodle 2: Blushing Bunny -->
+        <div class="doodle-card bunny-card" id="doodleBunny">
+          <div class="doodle-graphic">
+            <img src="assets/bunny.svg" alt="Blushing Bunny" class="doodle-img hop-anim" onerror="this.onerror=null; this.src='assets/teddy.png';">
+          </div>
+          <h4 class="doodle-name">Blushing Bunny 🐰</h4>
+          <p class="doodle-desc">“Sending you infinite nose-boops and cheek kisses!”</p>
+          <button class="doodle-interact-btn" data-msg="Bunny says: *Boop!* You are the prettiest girl in the world! 🐰🥕✨">Feed Carrot 🥕</button>
+        </div>
+
+        <!-- Doodle 3: Swaying Roses -->
+        <div class="doodle-card rose-card" id="doodleRose">
+          <div class="doodle-graphic">
+            <img src="assets/rose.svg" alt="Swaying Rose" class="doodle-img sway-anim" onerror="this.onerror=null; this.src='assets/rose.png';">
+          </div>
+          <h4 class="doodle-name">Everlasting Rose 🌹</h4>
+          <p class="doodle-desc">“A fresh pink rose that will never wither, just like my love.”</p>
+          <button class="doodle-interact-btn" data-msg="Rose says: *Petals flutter softly around you!* 🌹🌸💖">Smell Rose 🌸</button>
+        </div>
+
+        <!-- Doodle 4: Heart Balloons & Butterfly -->
+        <div class="doodle-card balloon-card" id="doodleBalloon">
+          <div class="doodle-graphic balloon-scene">
+            <div class="balloon-item b1">🎈</div>
+            <div class="balloon-item b2">💖</div>
+            <div class="butterfly-decor">🦋</div>
+          </div>
+          <h4 class="doodle-name">Balloons of Love 🎈</h4>
+          <p class="doodle-desc">“Carrying all my sweet thoughts directly to your window.”</p>
+          <button class="doodle-interact-btn" data-msg="Balloons say: Floating up to touch the clouds with you! 🎈☁️✨">Release Balloon ☁️</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==============================================
+       SECTION 4: WHY YOU ARE SPECIAL TO ME
+       ============================================== -->
+  <section class="section reasons-section" id="reasonsSection">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">REMINDERS FOR YOUR HEART ❤️</span>
+        <h2 class="section-title">Do You Even Know How Special You Are? 🥹</h2>
+        <p class="section-subtitle">Tap on each card to unlock a secret whisper from me...</p>
+      </div>
+
+      <div class="cards-grid">
+        <!-- Card 1: Your Smile -->
+        <div class="special-card" data-card="1">
+          <div class="card-glow"></div>
+          <div class="card-corner-badge">01</div>
+          <div class="card-photo-wrapper">
+            <div class="photo-tape"></div>
+            <img src="assets/smile.jpg" alt="Your Beautiful Smile" class="card-photo">
+            <div class="photo-heart-badge">🌸</div>
+          </div>
+          <h3 class="card-title">Your Smile</h3>
+          <p class="card-quote">
+            “Your smile is genuinely one of my favourite things in this entire world.”
+          </p>
+          <div class="card-secret-preview">
+            <span class="secret-tag">Tap to reveal secret message 💌</span>
+          </div>
+          <div class="card-secret-content">
+            <div class="secret-divider"></div>
+            <p class="secret-text">
+              ✨ <strong>Secret Note:</strong> Whenever you smile with your eyes crinkling, my heart does that weird happy flutter. It lights up the whole room, and I would do anything just to be the reason behind it.
+            </p>
+          </div>
+        </div>
+
+        <!-- Card 2: Your Cuteness -->
+        <div class="special-card" data-card="2">
+          <div class="card-glow"></div>
+          <div class="card-corner-badge">02</div>
+          <div class="card-photo-wrapper">
+            <div class="photo-tape"></div>
+            <img src="assets/cuteness.jpg" alt="Your Irresistible Cuteness" class="card-photo">
+            <div class="photo-heart-badge">🧸</div>
+          </div>
+          <h3 class="card-title">Your Cuteness</h3>
+          <p class="card-quote">
+            “You have this adorable way of making my heart melt without even trying.”
+          </p>
+          <div class="card-secret-preview">
+            <span class="secret-tag">Tap to reveal secret message 💌</span>
+          </div>
+          <div class="card-secret-content">
+            <div class="secret-divider"></div>
+            <p class="secret-text">
+              ✨ <strong>Secret Note:</strong> Even when you’re doing silly little things, complaining playfully, or pouting when you’re sleepy, you are the most precious girl on the planet to me.
+            </p>
+          </div>
+        </div>
+
+        <!-- Card 3: My Safe Place -->
+        <div class="special-card" data-card="3">
+          <div class="card-glow"></div>
+          <div class="card-corner-badge">03</div>
+          <div class="card-photo-wrapper">
+            <div class="photo-tape"></div>
+            <img src="assets/safe-place.jpg" alt="My Safe Place" class="card-photo">
+            <div class="photo-heart-badge">🏡</div>
+          </div>
+          <h3 class="card-title">My Safe Place</h3>
+          <p class="card-quote">
+            “Being with you feels like finding a little peace in this chaotic world.”
+          </p>
+          <div class="card-secret-preview">
+            <span class="secret-tag">Tap to reveal secret message 💌</span>
+          </div>
+          <div class="card-secret-content">
+            <div class="secret-divider"></div>
+            <p class="secret-text">
+              ✨ <strong>Secret Note:</strong> No matter how stressful or tiring life gets, just talking to you feels like coming home. You are my safe harbor, and I will always protect that peace for you.
+            </p>
+          </div>
+        </div>
+
+        <!-- Card 4: My Favourite Person -->
+        <div class="special-card" data-card="4">
+          <div class="card-glow"></div>
+          <div class="card-corner-badge">04</div>
+          <div class="card-photo-wrapper">
+            <div class="photo-tape"></div>
+            <img src="assets/favourite-person.jpg" alt="My Favourite Person" class="card-photo">
+            <div class="photo-heart-badge">❤️</div>
+          </div>
+          <h3 class="card-title">My Favourite Person</h3>
+          <p class="card-quote">
+            “If I had to choose my favourite person all over again, I would still choose you.”
+          </p>
+          <div class="card-secret-preview">
+            <span class="secret-tag">Tap to reveal secret message 💌</span>
+          </div>
+          <div class="card-secret-content">
+            <div class="secret-divider"></div>
+            <p class="secret-text">
+              ✨ <strong>Secret Note:</strong> Out of 8 billion people on Earth, there’s no one who could ever replace you. In every timeline, in every world, my heart would search and choose only you.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==============================================
+       SECTION 5: POLAROID MEMORIES SECTION
+       ============================================== -->
+  <section class="section polaroid-section" id="polaroidSection">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">OUR SWEET SCRAPBOOK 📸</span>
+        <h2 class="section-title">Moments I Treasure The Most ✨</h2>
+        <p class="section-subtitle">Little reminders of our laughter, silly jokes, and love...</p>
+      </div>
+
+      <div class="polaroid-gallery">
+        <!-- Polaroid 1: Train Journey (Safe Place) -->
+        <div class="polaroid-card polaroid-tilt-left" id="mainPolaroid">
+          <div class="washi-tape-strip tape-rose"></div>
+          <div class="polaroid-img-wrapper">
+            <img src="assets/safe-place.jpg" alt="Our Beautiful Memory" class="polaroid-img">
+          </div>
+          <div class="polaroid-caption">
+            <span class="caption-handwritten">You & Me, Against The World ❤️</span>
+            <span class="caption-date">Always & Forever</span>
+          </div>
+        </div>
+
+        <!-- Polaroid 2: Smile Memory -->
+        <div class="polaroid-card polaroid-tilt-right">
+          <div class="washi-tape-strip tape-lavender"></div>
+          <div class="polaroid-img-wrapper">
+            <img src="assets/smile.jpg" alt="Our Sweet Smiles" class="polaroid-img">
+          </div>
+          <div class="polaroid-caption">
+            <span class="caption-handwritten">Your Smile Lights My World 🌙</span>
+            <span class="caption-date">Pure happiness with you</span>
+          </div>
+        </div>
+
+        <!-- Polaroid 3: Cozy Hug / Favorite Person -->
+        <div class="polaroid-card polaroid-tilt-center">
+          <div class="washi-tape-strip tape-gold"></div>
+          <div class="polaroid-img-wrapper">
+            <img src="assets/favourite-person.jpg" alt="My Warmest Place" class="polaroid-img">
+          </div>
+          <div class="polaroid-caption">
+            <span class="caption-handwritten">My Safe Haven 🧸❤️</span>
+            <span class="caption-date">Where my heart belongs</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==============================================
+       SECTION 6: INTERACTIVE FORGIVENESS SECTION
+       ============================================== -->
+  <section class="section forgive-section" id="forgiveSection">
+    <div class="container forgive-container">
+      <div class="section-header">
+        <span class="section-tag">THE MOST IMPORTANT QUESTION 🥺</span>
+        <h2 class="section-title">Can Your Pookie Get One More Chance? 🥺</h2>
+        <p class="section-subtitle">Whatever you choose, my heart is right here, listening to you.</p>
+      </div>
+
+      <!-- Bear with Roses Visual -->
+      <div class="forgive-bear-wrapper">
+        <div class="forgive-bear-card" id="forgiveBearCard">
+          <div class="forgive-bear-art" id="forgiveBearArt">
+            <img src="assets/teddy.svg" alt="Teddy Bear holding roses" class="forgive-bear-img" id="forgiveBearImg" onerror="this.onerror=null; this.src='assets/teddy.png';">
+            <div class="rose-bouquet" id="roseBouquet">
+              <img src="assets/rose.svg" alt="Pink Roses" class="bouquet-img" onerror="this.onerror=null; this.src='assets/rose.png';">
+            </div>
+          </div>
+          <div class="pleading-speech-bubble" id="speechBubble">
+            “I promise I’ll cherish you and love you extra gently today and everyday! 🥺💐”
+          </div>
+        </div>
+      </div>
+
+      <!-- Decision Buttons -->
+      <div class="forgive-buttons-group" id="forgiveButtonsGroup">
+        <button class="btn btn-forgive-yes btn-bounce" id="btnForgiveYes">
+          <span class="btn-emoji">❤️</span>
+          <span class="btn-text">Okay, I Forgive You ❤️</span>
+        </button>
+
+        <button class="btn btn-forgive-no" id="btnForgiveAngry">
+          <span class="btn-emoji">🙈</span>
+          <span class="btn-text">I’m Still Angry 🙈</span>
+        </button>
+      </div>
+
+      <!-- Result Card (Shown after choice) -->
+      <div class="forgive-result-box" id="forgiveResultBox" style="display: none;">
+        <!-- Filled dynamically by JavaScript -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ==============================================
+       SECTION 7: FINAL LOVE NOTE
+       ============================================== -->
+  <section class="section final-section" id="finalSection">
+    <!-- Starry night background elements -->
+    <div class="moon-decor">🌙</div>
+    <div class="night-stars">
+      <span class="nstar s1">✨</span>
+      <span class="nstar s2">⭐</span>
+      <span class="nstar s3">✨</span>
+      <span class="nstar s4">🌟</span>
+      <span class="nstar s5">✨</span>
+    </div>
+
+    <div class="container final-container">
+      <div class="final-card glassmorphism">
+        <!-- Two Teddy Bears Hugging Illustration -->
+        <div class="final-hug-visual">
+          <img src="assets/hug.svg" alt="Two Teddy Bears Hugging" class="final-hug-img" id="finalHugImg" onerror="this.onerror=null; this.src='assets/teddy.png';">
+          <div class="halo-glow"></div>
+        </div>
+
+        <h2 class="final-heading">If I Could Be With You Right Now… ❤️</h2>
+
+        <div class="final-message-box">
+          <p class="final-line">I would hold your hand,</p>
+          <p class="final-line">look into your eyes,</p>
+          <p class="final-line">give you the tightest hug,</p>
+          <p class="final-line">kiss your forehead,</p>
+          <p class="final-line-strong">and remind you how precious you are to me.</p>
+
+          <div class="final-divider">🌸 🌸 🌸</div>
+
+          <p class="final-apology">I’m sorry, my love.</p>
+          <p class="final-promise">You deserve the best version of me.</p>
+          <p class="final-promise">And I want to become that person.</p>
+          <p class="final-signoff">I love you, meri jaan. ❤️</p>
+        </div>
+
+        <div class="final-action">
+          <button class="btn btn-hug btn-bounce" id="sendHugBtn">
+            <span class="btn-icon">🧸</span>
+            <span class="btn-text">Send Me A Virtual Hug 🧸</span>
+          </button>
+          <div class="hug-feedback" id="hugFeedback"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==============================================
+       FOOTER
+       ============================================== -->
+  <footer class="romantic-footer">
+    <div class="footer-content">
+      <p class="footer-note">
+        Made with infinite love <span class="footer-beating-heart">❤️</span> by your silly boy
+      </p>
+      <p class="footer-subtext">
+        Every pixel here was coded just to make you smile. You mean everything to me. 🧸✨
+      </p>
+      <div class="footer-doodles">
+        <span>🧸</span><span>🌸</span><span>💌</span><span>🐰</span><span>✨</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modal / Toast for Secret Heart Clicks & Pookie Messages -->
+  <div class="love-modal" id="loveModal" role="dialog" aria-hidden="true">
+    <div class="love-modal-backdrop" id="modalBackdrop"></div>
+    <div class="love-modal-content">
+      <button class="modal-close-btn" id="modalCloseBtn" aria-label="Close message">×</button>
+      <div class="modal-heart-icon">💖</div>
+      <h3 class="modal-title" id="modalTitle">A Whisper For You</h3>
+      <p class="modal-text" id="modalBody">You are loved beyond measure!</p>
+      <button class="btn btn-primary btn-sm modal-action-btn" id="modalActionBtn">Awww 🥺❤️</button>
+    </div>
+  </div>
+
+  <!-- Fullscreen Heart Confetti Canvas -->
+  <canvas id="confettiCanvas" class="confetti-canvas"></canvas>
+
+  <script src="script.js"></script>
+</body>
+</html>
+

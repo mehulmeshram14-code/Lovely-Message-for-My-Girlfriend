@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 420" width="100%" height="100%">
+  <defs>
+    <linearGradient id="photoSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFE5EC"/>
+      <stop offset="50%" stop-color="#FFD6E0"/>
+      <stop offset="100%" stop-color="#E8D5FF"/>
+    </linearGradient>
+    <filter id="photoShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#552233" flood-opacity="0.15"/>
+    </filter>
+  </defs>
+
+  <!-- Polaroid Paper Frame -->
+  <rect x="15" y="15" width="330" height="390" rx="14" fill="#FFFFFF" filter="url(#photoShadow)"/>
+
+  <!-- Photo Area -->
+  <rect x="35" y="35" width="290" height="280" rx="8" fill="url(#photoSky)"/>
+
+  <!-- Romantic Sun / Moon in background -->
+  <circle cx="180" cy="140" r="45" fill="#FFF0F5" opacity="0.6"/>
+
+  <!-- Distant Clouds & Stars -->
+  <path d="M60 80 Q75 65 95 80 Q115 65 130 80 Q130 95 60 95 Z" fill="#FFFFFF" opacity="0.7"/>
+  <path d="M230 90 Q245 75 265 90 Q285 75 300 90 Q300 105 230 105 Z" fill="#FFFFFF" opacity="0.7"/>
+  <circle cx="90" cy="55" r="2.5" fill="#FFD700"/>
+  <circle cx="270" cy="50" r="2.5" fill="#FFD700"/>
+
+  <!-- Couple Silhouette / Chibi Art -->
+  <!-- Him -->
+  <ellipse cx="140" cy="210" rx="30" ry="40" fill="#4A4E69"/>
+  <circle cx="140" cy="155" r="22" fill="#F7D6B5"/>
+  <path d="M120 150 Q140 130 160 148 Q150 135 130 138 Z" fill="#22223B"/> <!-- Hair -->
+  <!-- Her -->
+  <ellipse cx="210" cy="215" rx="28" ry="38" fill="#F28482"/>
+  <circle cx="210" cy="160" r="20" fill="#FCE1D4"/>
+  <!-- Her long cute hair -->
+  <path d="M190 155 Q210 135 230 155 Q235 185 230 205 Q225 180 225 165 Z" fill="#4A2810"/>
+  <path d="M188 160 Q185 190 190 205 Q195 180 195 165 Z" fill="#4A2810"/>
+  <circle cx="225" cy="150" r="6" fill="#FF4D6D"/> <!-- Flower in hair -->
+
+  <!-- Holding Hands & Heart -->
+  <path d="M155 210 Q175 225 195 210" stroke="#F7D6B5" stroke-width="8" stroke-linecap="round" fill="none"/>
+  
+  <g transform="translate(175, 120)">
+    <path d="M0 -8 C-6 -18 -18 -10 -18 0 C-18 10 0 18 0 24 C0 18 18 10 18 0 C18 -10 6 -18 0 -8 Z" fill="#FF4D6D"/>
+  </g>
+
+  <!-- Washi tape at top -->
+  <rect x="130" y="5" width="100" height="25" rx="3" fill="#FFD6E0" opacity="0.85" transform="rotate(-2 180 15)"/>
+  
+  <!-- Polaroid Caption -->
+  <text x="180" y="352" font-family="'Caveat', cursive, sans-serif" font-size="24" font-weight="bold" fill="#FF4D6D" text-anchor="middle">Our Sweetest Memories 📸❤️</text>
+  <text x="180" y="380" font-family="'Quicksand', sans-serif" font-size="13" fill="#888888" text-anchor="middle">(You can replace this with our-photo.jpg)</text>
+</svg>
